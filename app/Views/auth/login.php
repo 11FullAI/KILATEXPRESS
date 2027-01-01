@@ -21,9 +21,14 @@
                         Login akun Anda
                     </p>
 
-                    <?php if (session()->getFlashdata('error')): ?>
+                    <?php
+                    $errorMsg = $error ?? session()->getFlashdata('error');
+                    if ($errorMsg): ?>
                         <div class="alert alert-danger">
-                            <?= esc(session()->getFlashdata('error')) ?>
+                            <?= esc($errorMsg) ?>
+                            <?php if (strpos($errorMsg, 'Terlalu banyak') !== false): ?>
+                                <br><small>Silakan coba kembali beberapa saat lagi.</small>
+                            <?php endif; ?>
                         </div>
                     <?php endif; ?>
 
