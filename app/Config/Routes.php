@@ -6,6 +6,8 @@ use CodeIgniter\Router\RouteCollection;
  * @var RouteCollection $routes
  */
 $routes->get('/', 'Home::index');
+$routes->get('tracking', 'Tracking::index');
+
 
 $routes->get('DatabaseTest', 'DatabaseTest::index');
 $routes->get('login', 'Auth::login');
