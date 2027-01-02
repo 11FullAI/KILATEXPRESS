@@ -37,10 +37,10 @@
             <h5>Menu Customer</h5>
 
             <ul>
-                <li>Lacak Pengiriman</li>
+                <li><a href="<?= base_url('tracking') ?>">Lacak Pengiriman</a></li>
                 <li>Riwayat Pengiriman</li>
-                <li>Buat Pengaduan</li>
-                <li>Riwayat Pengaduan</li>
+                <li><a href="<?= base_url('complaints/create') ?>">Buat Pengaduan</a></li>
+                <li><a href="<?= base_url('complaints') ?>">Riwayat Pengaduan</a></li>
             </ul>
 
             <p class="text-muted mb-0">

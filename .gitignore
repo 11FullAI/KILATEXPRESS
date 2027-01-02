@@ -126,3 +126,8 @@ nb-configuration.xml
 /phpunit*.xml
 /.phpunit.*.cache
 
+
+
+# Security cleanup
+*.db
+.env.bak*
